@@ -46,52 +46,40 @@ const subscribe = () => {
 
 <template>
   <div class="-mx-4 -mt-20 md:-mx-10 lg:-mx-20">
-    <section
-      class="relative min-h-170 overflow-hidden bg-[#deddd8] px-6 pb-14 pt-28 md:px-12 lg:px-20 lg:pt-36"
-    >
+    <section class="relative h-[92vh] min-h-170 overflow-hidden bg-[#181817]">
+      <NuxtImg
+        src="/images/KalungDeadClown.png"
+        alt="2027 New York City Calendar"
+        class="absolute inset-0 h-full w-full object-cover object-center opacity-80"
+      />
       <div
-        class="mx-auto grid min-h-145 max-w-7xl items-center gap-12 lg:grid-cols-[0.85fr_1.15fr]"
+        class="absolute inset-0 bg-gradient-to-t from-[#181817] via-[#181817]/30 to-transparent"
+        aria-hidden="true"
+      />
+      <div
+        class="relative z-1 flex h-full flex-col items-center justify-end px-6 pb-20 text-center md:pb-24"
       >
-        <div class="relative z-1 max-w-xl">
-          <p
-            class="mb-8 font-mono text-[10px] uppercase tracking-[0.28em] text-[#55534e]"
-          >
-            Swave / Objects to keep
-          </p>
-          <h1
-            class="max-w-155 text-[clamp(4.2rem,10vw,9.5rem)] leading-[0.8] tracking-[-0.04em] text-[#181817]"
-          >
-            Wear your<br />wonder.
-          </h1>
-          <p class="mt-10 max-w-sm text-sm leading-7 text-[#4b4945]">
-            Perhiasan kecil dengan karakter besar. Dibuat untuk menemani gerak
-            sehari-hari, bukan sekadar disimpan.
-          </p>
-          <NuxtLink
-            to="/product"
-            class="mt-8 inline-flex min-h-12 items-center gap-3 bg-[#181817] px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#f2f1ed] transition-colors duration-300 hover:bg-[#484641] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#181817]"
-          >
-            Explore collection
-            <ArrowUpRight class="size-4" aria-hidden="true" />
-          </NuxtLink>
-        </div>
-
-        <div class="relative mx-auto w-full max-w-155 lg:mr-0">
-          <div
-            class="absolute -left-10 top-8 hidden h-px w-28 bg-[#8e8b83] lg:block"
-            aria-hidden="true"
-          />
-          <NuxtImg
-            src="/images/KalungDeadClown.png"
-            alt="Kalung berbentuk figur dengan detail sculptural"
-            class="h-130 w-full object-contain object-center md:h-155"
-          />
-          <p
-            class="absolute bottom-0 right-0 font-mono text-[10px] uppercase tracking-[0.2em] text-[#55534e]"
-          >
-            Fig. 01 / Dead Clown
-          </p>
-        </div>
+        <p
+          class="mb-5 font-mono text-[10px] uppercase tracking-[0.28em] text-[#d0cdc5]"
+        >
+          Swave / Objects to keep
+        </p>
+        <h1
+          class="max-w-3xl text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] tracking-[-0.02em] text-[#f2f1ed]"
+        >
+          2027 New York City Calendar
+        </h1>
+        <p class="mt-5 max-w-md text-sm leading-7 text-[#d0cdc5]">
+          Now shipping to nearly any country in the world. Order your copy
+          today.
+        </p>
+        <NuxtLink
+          to="/product"
+          class="mt-8 inline-flex min-h-12 items-center gap-3 bg-[#f2f1ed] px-8 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#181817] transition-colors duration-300 hover:bg-[#d0cdc5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f2f1ed]"
+        >
+          Shop Now
+          <ArrowUpRight class="size-4" aria-hidden="true" />
+        </NuxtLink>
       </div>
     </section>
 
@@ -157,6 +145,30 @@ const subscribe = () => {
             class="inline-block border-b border-[#181817] pb-1 text-xs font-semibold uppercase tracking-[0.16em] text-[#181817] transition-opacity hover:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#181817]"
             >View all pieces</NuxtLink
           >
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#f2f1ed] px-6 py-24 md:px-12 lg:px-20">
+      <div class="mx-auto max-w-5xl">
+        <p
+          class="mb-4 text-center font-mono text-[10px] uppercase tracking-[0.28em] text-[#66635c]"
+        >
+          Swave in motion
+        </p>
+        <h2
+          class="mb-10 text-center text-4xl leading-none text-[#181817] md:text-6xl"
+        >
+          See it move.
+        </h2>
+        <div class="aspect-video w-full overflow-hidden bg-[#181817]">
+          <iframe
+            class="h-full w-full"
+            src="https://www.youtube.com/embed/joOLhsOJ0FY"
+            title="Swave in motion"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          />
         </div>
       </div>
     </section>
@@ -237,6 +249,38 @@ const subscribe = () => {
             {{ subscriptionMessage }}
           </p>
         </form>
+      </div>
+    </section>
+
+    <section class="relative h-115 overflow-hidden bg-[#181817] md:h-130">
+      <NuxtImg
+        src="/images/KalungTopeng.png"
+        alt="Edit like Ethan"
+        class="absolute inset-0 h-full w-full object-cover object-center opacity-70"
+      />
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-[#181817] via-[#181817]/40 to-transparent"
+        aria-hidden="true"
+      />
+      <div
+        class="relative z-1 flex h-full flex-col items-center justify-end px-6 pb-16 text-center md:pb-20"
+      >
+        <h2
+          class="max-w-xl text-4xl leading-[0.95] text-[#f2f1ed] md:text-6xl"
+        >
+          Edit like Ethan
+        </h2>
+        <p class="mt-4 max-w-sm text-sm leading-7 text-[#d0cdc5]">
+          Discover which of Ethan's bestselling Lightroom preset collections
+          matches your style!
+        </p>
+        <NuxtLink
+          to="/product"
+          class="mt-8 inline-flex min-h-12 items-center gap-3 bg-[#f2f1ed] px-8 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#181817] transition-colors duration-300 hover:bg-[#d0cdc5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f2f1ed]"
+        >
+          Shop now
+          <ArrowUpRight class="size-4" aria-hidden="true" />
+        </NuxtLink>
       </div>
     </section>
 
