@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Star, StarOff } from "lucide-vue-next";
 import Autoplay from "embla-carousel-autoplay";
-import { formatRupiah, isLocalImagePath } from "~/lib/utils";
+import { formatRupiah, isLocalImagePath, slugify } from "~/lib/utils";
 import type { ProductVariantsType } from "~/types/product";
 import { useOneProducts } from "~/composables/product/useOneProduct";
 import { useRecProduct } from "~/composables/product/useRecProduct";
@@ -12,7 +12,8 @@ const route = useRoute();
 const router = useRouter();
 const token = useCookie("token");
 
-const paramSlug = computed(() => route.params.slug as string);
+const paramCategory = computed(() => route.params.category as string);
+const paramSlug = computed(() => route.params.product as string);
 
 const {
   data: DataProduct,
@@ -39,6 +40,20 @@ if (isProductError.value) {
 } else if (isRecError.value) {
   throw recError;
 }
+
+// Keep the URL canonical: /<category-slug>/<product-slug>
+watch(
+  () => DataProduct.value,
+  (product) => {
+    if (!product) return;
+    const canonicalCategory = slugify(product.category);
+    if (canonicalCategory !== paramCategory.value) {
+      router.replace(`/${canonicalCategory}/${product.slug}`);
+    }
+  },
+  { immediate: true },
+);
+
 const defaultVariant = computed(() => DataProduct.value?.variant?.[0]);
 
 const currentImg = ref(0);
@@ -108,6 +123,19 @@ const handleCart = () => {
 
 <template>
   <section class="flex flex-col gap-5">
+    <nav
+      class="flex items-center gap-2 py-5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground"
+      aria-label="Breadcrumb"
+    >
+      <NuxtLink to="/" class="hover:text-foreground">Home</NuxtLink>
+      <span>/</span>
+      <NuxtLink :to="`/${paramCategory}`" class="hover:text-foreground">{{
+        DataProduct?.category || paramCategory
+      }}</NuxtLink>
+      <span>/</span>
+      <span class="text-foreground">{{ DataProduct?.name }}</span>
+    </nav>
+
     <section
       class="lg:grid lg:grid-cols-3 space-y-8 space-x-8 py-5 justify-center items-center w-full flex-1"
     >
@@ -406,7 +434,7 @@ const handleCart = () => {
       <h1 class="text-4xl mb-6 text-center">Related Products</h1>
       <div class="text-end mb-3">
         <NuxtLink
-          to="/product"
+          :to="`/${paramCategory}`"
           class="text-base font-semibold text-muted-foreground"
         >
           See More

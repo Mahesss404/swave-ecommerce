@@ -2,6 +2,7 @@ import z from "zod";
 
 export const CategorySchema = z.object({
     category: z.string(),
+    slug: z.string(),
     count: z.number(),
 })
 

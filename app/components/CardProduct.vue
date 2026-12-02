@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Star } from "lucide-vue-next";
-import { formatRupiah, isLocalImagePath } from "~/lib/utils";
+import { formatRupiah, isLocalImagePath, slugify } from "~/lib/utils";
 import type { ProductType } from "~/types/product";
 
 const props = defineProps<{
@@ -11,7 +11,10 @@ const API_URL = useRuntimeConfig().public.API_URL;
 </script>
 
 <template>
-  <NuxtLink :to="`/product/${product.slug}`" class="grid gap-3 w-full">
+  <NuxtLink
+    :to="`/${slugify(product.category)}/${product.slug}`"
+    class="grid gap-3 w-full"
+  >
     <div class="aspect-square overflow-hidden">
       <NuxtImg
         :src="

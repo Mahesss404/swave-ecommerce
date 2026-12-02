@@ -1,4 +1,5 @@
 import products from "~/data/products.json";
+import { slugify } from "~/lib/utils";
 
 export default defineEventHandler(() => {
   const categoryCountMap = new Map<string, number>();
@@ -11,6 +12,7 @@ export default defineEventHandler(() => {
   const data = Array.from(categoryCountMap.entries()).map(
     ([category, count]) => ({
       category,
+      slug: slugify(category),
       count,
     })
   );

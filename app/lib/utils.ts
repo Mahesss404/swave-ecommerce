@@ -36,6 +36,14 @@ export const isLocalImagePath = (value: string) => {
   return value.startsWith("images/");
 };
 
+export const slugify = (value: string) => {
+  return value
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+};
+
 export const formatToDDMMYYYY = (dateValue: DateValue | undefined) => {
   if (!dateValue) return "";
 

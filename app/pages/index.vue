@@ -11,24 +11,32 @@ const subscriptionMessage = ref("");
 
 const products = [
   {
-    name: "Naga Pendant",
-    detail: "Sculptural pendant",
-    image: "/images/KalungNaga.png",
+    name: "Ring",
+    detail: "Twisted silver form",
+    image:
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80",
+    category: "ring",
   },
   {
-    name: "Strawberry Pendant",
-    detail: "Playful silver form",
-    image: "/images/KalungStroberi.png",
+    name: "Necklace",
+    detail: "Heavy link chain",
+    image:
+      "https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?auto=format&fit=crop&w=800&q=80",
+    category: "necklace",
   },
   {
-    name: "Seated Figure",
-    detail: "Hand-finished pendant",
-    image: "/images/KalungOrangDuduk.png",
+    name: "Bracelet",
+    detail: "Ripple cuff bangle",
+    image:
+      "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=80",
+    category: "bracelet",
   },
   {
-    name: "Mask Pendant",
-    detail: "Polished statement piece",
-    image: "/images/KalungTopeng.png",
+    name: "Earring",
+    detail: "Sculptural drop form",
+    image:
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80",
+    category: "earring",
   },
 ];
 
@@ -109,7 +117,7 @@ const subscribe = () => {
           <NuxtLink
             v-for="(product, index) in products"
             :key="product.name"
-            to="/product"
+            :to="`/${product.category}`"
             class="group block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#181817]"
             :class="index === 1 ? 'md:mt-16' : index === 3 ? 'md:mt-8' : ''"
           >
