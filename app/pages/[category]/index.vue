@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { ArrowUpRight } from "lucide-vue-next";
-import { categoryContent, defaultCategoryContent } from "~/data/categoryContent";
+import {
+  categoryContent,
+  categoryHeroVideo,
+  defaultCategoryContent,
+} from "~/data/categoryContent";
 import { useCategory } from "~/composables/category/useCategory";
 import { useProducts } from "~/composables/product/useProducts";
 import { isLocalImagePath, slugify } from "~/lib/utils";
@@ -40,6 +44,7 @@ const content = computed(
 );
 
 const heroImage = computed(() => categoryProducts.value[0]?.product_images);
+const heroVideo = computed(() => categoryHeroVideo[categorySlug.value]);
 
 const otherCategories = computed(() =>
   (categories.value || []).filter((item) => item.slug !== categorySlug.value),
@@ -80,8 +85,17 @@ const otherCategories = computed(() =>
 
     <template v-else>
       <section class="relative h-[85vh] min-h-150 overflow-hidden bg-[#181817]">
+        <video
+          v-if="heroVideo"
+          :src="heroVideo"
+          class="absolute inset-0 h-full w-full object-cover object-center opacity-80"
+          autoplay
+          muted
+          loop
+          playsinline
+        />
         <NuxtImg
-          v-if="heroImage"
+          v-else-if="heroImage"
           :src="
             isLocalImagePath(heroImage) ? `${API_URL}/${heroImage}` : heroImage
           "

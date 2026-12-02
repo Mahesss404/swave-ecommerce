@@ -11,11 +11,10 @@ const subscriptionMessage = ref("");
 
 const products = [
   {
-    name: "Ring",
-    detail: "Twisted silver form",
-    image:
-      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80",
-    category: "ring",
+    name: "Keychain",
+    detail: "JDM-inspired mega keychain",
+    image: "/images/SkylineKeychain.png",
+    category: "keychain",
   },
   {
     name: "Necklace",

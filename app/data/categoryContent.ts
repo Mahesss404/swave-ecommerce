@@ -66,6 +66,18 @@ export const categoryContent: Record<string, CategoryContent> = {
       "Dikemas dengan kotak Swave",
     ],
   },
+  keychain: {
+    tagline: "JDM collab, mega edition",
+    heading: "Mega Keychain, livery edition.",
+    description:
+      "Mega Keychain adalah companion robot kecil hasil kolaborasi Swave dengan budaya JDM — tiap unit dibalut livery ikonik (Silvia, Skyline, Kenmeri) dan punya reaksi gyroscope sendiri setiap kali digantung atau digoyang. Dirilis terbatas, bukan sekadar gantungan kunci.",
+    features: [
+      "Gyroscope-reactive, bereaksi terhadap gerakan dan goncangan",
+      "30+ animasi LED eksklusif di tiap unit",
+      "Baterai USB-C rechargeable, fully wireless",
+      "Edisi livery terbatas dengan nomor seri",
+    ],
+  },
 };
 
 export const defaultCategoryContent: CategoryContent = {
@@ -79,4 +91,8 @@ export const defaultCategoryContent: CategoryContent = {
     "Desain terbatas, tidak diproduksi masal",
     "Dikemas dengan kotak Swave",
   ],
+};
+
+export const categoryHeroVideo: Record<string, string> = {
+  keychain: "/videos/keychain-hero.mp4",
 };

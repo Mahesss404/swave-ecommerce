@@ -547,5 +547,136 @@
         "description": "Kualitas materialnya terasa premium, kilauannya tahan lama walau terkena parfum."
       }
     ]
+  },
+  {
+    "id": 13,
+    "slug": "silvia-mega-keychain",
+    "name": "Silvia Mega Keychain",
+    "price": 549000,
+    "product_images": "/images/SilviaKeychain.png",
+    "category": "Keychain",
+    "star": 4.9,
+    "sold": 56,
+    "description": "Keychain robot bertema livery JDM Silvia, hasil kolaborasi terbatas Swave x automotive culture. Badan metal die-cast dengan sendi gyroscope-reactive yang bereaksi saat digantung atau digoyangkan, dilengkapi lampu LED dan animasi tersembunyi di bagian mata. Edisi terbatas, tiap unit diberi nomor seri.",
+    "variant": [
+      {
+        "id": 1301,
+        "variant": "Silvia Livery - Standard",
+        "price": 549000,
+        "stock": 14
+      },
+      {
+        "id": 1302,
+        "variant": "Silvia Livery - Glow Edition",
+        "price": 599000,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "id": 26,
+        "image_path": "/images/SilviaKeychain.png"
+      },
+      {
+        "id": 27,
+        "image_path": "/images/SilviaKeychain.png"
+      }
+    ],
+    "review": [
+      {
+        "name": "Rangga Saputra",
+        "star": 5,
+        "description": "Detail liverynya rapi banget, gyroscope-nya kerasa premium bukan mainan murahan."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "skyline-mega-keychain",
+    "name": "Skyline Mega Keychain",
+    "price": 579000,
+    "product_images": "/images/SkylineKeychain.png",
+    "category": "Keychain",
+    "star": 5.0,
+    "sold": 71,
+    "description": "Keychain robot dengan livery Skyline ikonik, dilengkapi 30+ animasi eksklusif dan mode gyroscope-reactive yang merespons gerakan. Baterai USB-C rechargeable, fully wireless, cocok digantung di tas maupun gantungan kunci kendaraan. Dirilis sebagai bagian dari edisi terbatas JDM Collab.",
+    "variant": [
+      {
+        "id": 1401,
+        "variant": "Skyline Livery - Standard",
+        "price": 579000,
+        "stock": 20
+      },
+      {
+        "id": 1402,
+        "variant": "Skyline Livery - Glow Edition",
+        "price": 629000,
+        "stock": 10
+      }
+    ],
+    "images": [
+      {
+        "id": 28,
+        "image_path": "/images/SkylineKeychain.png"
+      },
+      {
+        "id": 29,
+        "image_path": "/images/SkylineKeychain.png"
+      }
+    ],
+    "review": [
+      {
+        "name": "Bimo Aditya",
+        "star": 5,
+        "description": "Animasinya banyak banget variasinya, nggak bosen meskipun dipandang tiap hari."
+      },
+      {
+        "name": "Clarissa Wijaya",
+        "star": 5,
+        "description": "Build quality-nya solid, bukan plastik ringkih. Worth it untuk koleksi."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "kenmeri-mega-keychain",
+    "name": "Kenmeri Mega Keychain",
+    "price": 599000,
+    "product_images": "/images/KenmeriKeychain.png",
+    "category": "Keychain",
+    "star": 4.8,
+    "sold": 43,
+    "description": "Edisi Kenmeri dari lini Mega Keychain, terinspirasi dari ikon klasik JDM generasi lawas. Dibungkus bodi die-cast dengan aksen retro, tetap membawa fitur gyroscope-reactive, lampu animasi, dan baterai rechargeable khas seluruh lini Mega Keychain.",
+    "variant": [
+      {
+        "id": 1501,
+        "variant": "Kenmeri Livery - Standard",
+        "price": 599000,
+        "stock": 11
+      },
+      {
+        "id": 1502,
+        "variant": "Kenmeri Livery - Glow Edition",
+        "price": 649000,
+        "stock": 6
+      }
+    ],
+    "images": [
+      {
+        "id": 30,
+        "image_path": "/images/KenmeriKeychain.png"
+      },
+      {
+        "id": 31,
+        "image_path": "/images/KenmeriKeychain.png"
+      }
+    ],
+    "review": [
+      {
+        "name": "Fajar Ramadhan",
+        "star": 5,
+        "description": "Nuansa retronya dapet banget, jadi favorit di antara koleksi keychain lain."
+      }
+    ]
   }
 ]
