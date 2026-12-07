@@ -38,5 +38,8 @@ export default defineNuxtConfig({
     enqueue: false,
     limit: 1,
   },
+  image: {
+    provider: "none",
+  },
   components: true,
 });

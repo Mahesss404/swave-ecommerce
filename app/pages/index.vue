@@ -253,13 +253,15 @@ const subscribe = () => {
         </div> -->
         <div class="aspect-video w-full overflow-hidden bg-[#181817]">
           <video
-            src="/videos/keychain-hero.mp4"
             class="h-full w-full object-cover object-center"
             autoplay
             muted
             loop
             playsinline
-          />
+            preload="metadata"
+          >
+            <source src="/videos/keychain-hero.mp4" type="video/mp4" />
+          </video>
         </div>
       </div>
     </section>
@@ -316,14 +318,16 @@ const subscribe = () => {
 
     <section class="relative h-115 overflow-hidden bg-[#181817] md:h-130">
       <video
-        src="/videos/keychain-hero.mp4"
         class="absolute inset-0 h-full w-full object-cover object-center opacity-70"
         autoplay
         muted
         loop
         playsinline
+        preload="metadata"
         aria-hidden="true"
-      />
+      >
+        <source src="/videos/keychain-hero.mp4" type="video/mp4" />
+      </video>
       <div
         class="absolute inset-0 bg-gradient-to-t from-[#181817] via-[#181817]/40 to-transparent"
         aria-hidden="true"
