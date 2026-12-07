@@ -3,6 +3,13 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
+  app: {
+    head: {
+      link: [
+        { rel: "icon", type: "image/png", href: "/logo/Favicon-White.png" },
+      ],
+    },
+  },
   runtimeConfig: {
     public: {
       API_URL: process.env.API_URL,
