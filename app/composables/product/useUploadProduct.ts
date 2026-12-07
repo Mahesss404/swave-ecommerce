@@ -12,7 +12,7 @@ export const useUploadProduct = () => {
         const token = useCookie("token");
         const res = await $api.post("/product", formData, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
             "Content-Type": "multipart/form-data",
           },
         });

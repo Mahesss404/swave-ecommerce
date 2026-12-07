@@ -14,7 +14,7 @@ export const useAddCart = () => {
         const token = useCookie("token");
         const res = await $api.post("/cart", payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

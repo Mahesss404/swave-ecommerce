@@ -13,7 +13,7 @@ export const useDetailCheckout = (orderId: Ref<string>) => {
         const token = useCookie("token");
         const res = await $api.get(`checkout/me/${orderId.value}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
 

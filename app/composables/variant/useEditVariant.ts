@@ -18,7 +18,7 @@ export const useEditVariant = (slug: Ref<string>) => {
       const token = useCookie("token");
       const res = await $api.put(`/variant/${productId}/${variant}`, payload, {
         headers: {
-          Authorization: `${token.value}`,
+          Authorization: `Bearer ${token.value}`,
         },
       });
       return res.data;

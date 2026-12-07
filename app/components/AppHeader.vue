@@ -12,7 +12,7 @@ const isMobileMenuOpen = ref(false);
 
 <template>
   <header
-    class="fixed w-full p-5 top-0 left-0 bg-background z-2 md:px-10 lg:px-20 flex justify-center"
+    class="fixed w-full p-5 top-9 left-0 bg-background z-2 md:px-10 lg:px-20 flex justify-center"
   >
     <CartHeader />
     <div class="w-full max-w-300">

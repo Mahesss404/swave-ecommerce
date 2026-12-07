@@ -13,7 +13,7 @@ export const useAddCategory = () => {
         const token = useCookie("token");
         const res = await $api.post("/category", payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

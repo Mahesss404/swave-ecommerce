@@ -13,7 +13,7 @@ export const useDeleteAddress = () => {
         const token = useCookie("token");
         const res = await $api.delete(`/account/address/${id}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

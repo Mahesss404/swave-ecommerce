@@ -12,7 +12,7 @@ export const useUsers = () => {
         const token = useCookie("token");
         const res = await $api.get("account/profile/me", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as UserType;

@@ -13,9 +13,7 @@ const brandImg = [QRIS, Gopay, Dana, Spay];
         <div class="grid gap-4">
           <NuxtImg :src="logoWhite" alt="logo" class="w-[145px]" />
           <p class="md:w-[300px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
-            vel ipsum et arcu egestas pretium non nec eros. Class aptent taciti
-            sociosqu
+            Nuesa is an independent consumer technology brand exploring the intersection of engineering, design, and everyday experiences. <br><br> Built with curiosity. Designed with personality.
           </p>
         </div>
 
@@ -47,7 +45,7 @@ const brandImg = [QRIS, Gopay, Dana, Spay];
 
       <div class="border-t border-backgound py-5 text-center mt-5">
         &copy; All Right Reserved By
-        <NuxtLink to="/" class="underline text-white">Swave</NuxtLink>
+        <NuxtLink to="/" class="underline text-white">Nuesa</NuxtLink>
       </div>
     </div>
   </footer>

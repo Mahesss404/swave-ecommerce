@@ -12,7 +12,7 @@ export const useReview = () => {
         const token = useCookie("token");
         const res = await $api.get("account/review/me", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as ReviewHistoryType[];

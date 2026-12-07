@@ -15,7 +15,7 @@ export const useDetailCheckoutAdmin = (orderId: Ref<string>) => {
       try {
         const res = await $api.get(`checkout/${orderId.value}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as CheckoutDetailAdminType;

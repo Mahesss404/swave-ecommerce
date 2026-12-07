@@ -14,7 +14,7 @@ export const useAddAddress = () => {
         const token = useCookie("token");
         const res = await $api.post("/account/address", payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

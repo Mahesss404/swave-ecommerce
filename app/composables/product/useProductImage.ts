@@ -18,7 +18,7 @@ export const addProductImage = (slug: Ref<string>) => {
         const token = useCookie("token");
         await $api.post(`/product/${productId}/image`, formData, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
             "Content-Type": "multipart/form-data",
           },
         });
@@ -56,7 +56,7 @@ export const updateProductImage = (slug: Ref<string>) => {
         const token = useCookie("token");
         await $api.post(`/product/${productId}/image/${imageId}`, formData, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
             "Content-Type": "multipart/form-data",
           },
         });
@@ -92,7 +92,7 @@ export const deleteProductImage = (slug: Ref<string>) => {
         const token = useCookie("token");
         await $api.delete(`/product/${productId}/image/${imageId}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
       } catch (err) {

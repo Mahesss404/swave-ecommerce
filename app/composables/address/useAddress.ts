@@ -13,7 +13,7 @@ export const useAddress = () => {
         const token = useCookie("token");
         const res = await $api.get("account/address", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as AddressType[];
@@ -40,7 +40,7 @@ export const useAddressDistance = (
           `account/address/distance/${unref(addressId)}`,
           {
             headers: {
-              Authorization: `${token.value}`,
+              Authorization: `Bearer ${token.value}`,
             },
           },
         );

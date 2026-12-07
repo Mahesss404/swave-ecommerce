@@ -14,7 +14,7 @@ export const useDetailUser = (username: Ref<string>) => {
       try {
         const res = await $api.get(`/account/profile/${username.value}`, {
           headers: {
-            Authorization: `Bearer ${token.value}`,
+            Authorization: `Bearer Bearer ${token.value}`,
           },
         });
         return res.data.data as UserDetailAdminType;

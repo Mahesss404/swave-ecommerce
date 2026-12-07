@@ -75,7 +75,7 @@ export const useOverview = () => {
           data: DashboardOverviewResponse;
         }>("dashboard/overview", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data;

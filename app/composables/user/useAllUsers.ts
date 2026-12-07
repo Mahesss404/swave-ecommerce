@@ -12,7 +12,7 @@ export const useAllUsers = () => {
         const token = useCookie("token");
         const res = await $api.get("account/profile", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as AllUserAdminType[];

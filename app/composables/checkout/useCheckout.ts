@@ -12,7 +12,7 @@ export const useCheckout = () => {
         const token = useCookie("token");
         const res = await $api.post("/checkout", payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data;

@@ -12,7 +12,7 @@ export const useCartCount = () => {
         const token = useCookie("token");
         const res = await $api.get("/cart/count", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as number;

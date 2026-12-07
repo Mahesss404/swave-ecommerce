@@ -1,8 +1,9 @@
 <template>
   <div class="">
+    <AppMarquee />
     <AppHeader />
 
-    <main class="overflow-hidden mt-20 relative">
+    <main class="overflow-hidden mt-29 relative">
       <slot />
     </main>
 

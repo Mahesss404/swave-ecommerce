@@ -12,7 +12,7 @@ export const useHistory = () => {
         const token = useCookie("token");
         const res = await $api.get("checkout/me", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as CheckoutHistoryType[];

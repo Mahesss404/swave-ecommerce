@@ -19,7 +19,7 @@ export const useUploadProductVariant = (slug?: Ref<string>) => {
         const token = useCookie("token");
         const res = await $api.post(`/variant/${productId}`, payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

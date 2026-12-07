@@ -12,7 +12,7 @@ export const useDeleteProduct = () => {
         const token = useCookie("token");
         const res = await $api.delete(`/product/${productId}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

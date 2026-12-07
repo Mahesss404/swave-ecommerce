@@ -12,7 +12,7 @@ export const useDeleteVariant = (slug: Ref<string>) => {
         const token = useCookie("token");
         const res = await $api.delete(`/variant/${productId}/${variant}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

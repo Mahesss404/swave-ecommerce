@@ -13,7 +13,7 @@ export const useEditCart = () => {
         const token = useCookie("token");
         await $api.put(`/cart/${payload.id}`, payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
       } catch (err) {

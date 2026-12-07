@@ -16,7 +16,7 @@ export const useEditProduct = (slug: Ref<string>) => {
       const token = useCookie("token");
       const res = await $api.put(`/product/${productId}`, payload, {
         headers: {
-          Authorization: `${token.value}`,
+          Authorization: `Bearer ${token.value}`,
         },
       });
       console.log("Edit Product API Response:", res.data);

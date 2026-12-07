@@ -14,7 +14,7 @@ export const useAddReview = () => {
         const token = useCookie("token");
         const res = await $api.post("/account/review", payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

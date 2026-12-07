@@ -1,8 +1,9 @@
-import logoBlack from "/logo/swave_black.svg";
-import logoWhite from "/logo/swave_white.svg";
+import logoBlack from "/logo/nuesa-black.svg";
+import logoWhite from "/logo/nuesa-white.svg";
 import BlackPick from "/pick/blackPick.png";
 import AboutImg1 from "/images/AboutImage.png";
-import KalungAyam from "/images/KalungAyam.png";
+import mockBlack1 from "/images/mock_black_1.jpg";
+import mockRed1 from "/images/mock_red_1.jpg";
 import KalungDeadClown from "/images/KalungDeadClown.png";
 import KalungDisko from "/images/KalungDisko.png";
 import KalungKelinci from "/images/KalungKelinci.png";
@@ -24,7 +25,8 @@ export {
   logoWhite,
   BlackPick,
   AboutImg1,
-  KalungAyam,
+  mockBlack1,
+  mockRed1,
   KalungDeadClown,
   KalungDisko,
   KalungKelinci,

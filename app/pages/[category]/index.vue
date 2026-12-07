@@ -112,7 +112,7 @@ const otherCategories = computed(() =>
           <p
             class="mb-5 font-mono text-[10px] uppercase tracking-[0.28em] text-[#d0cdc5]"
           >
-            Swave / {{ content.tagline }}
+            Nuesa / {{ content.tagline }}
           </p>
           <h1
             class="max-w-3xl text-[clamp(2.4rem,7vw,6rem)] leading-[0.95] tracking-[-0.02em] text-[#f2f1ed]"
@@ -226,15 +226,16 @@ const otherCategories = computed(() =>
             04 / Explore more
           </p>
           <div class="flex flex-wrap gap-4">
-            <NuxtLink
+            <span
               v-for="other in otherCategories"
               :key="other.slug"
-              :to="`/${other.slug}`"
-              class="inline-flex items-center gap-2 border border-[#f2f1ed]/30 px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] transition-colors duration-300 hover:bg-[#f2f1ed] hover:text-[#181817]"
+              aria-disabled="true"
+              title="Coming Soon"
+              class="group inline-flex cursor-not-allowed select-none items-center gap-2 border border-[#f2f1ed]/20 px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#f2f1ed]/50 transition-colors duration-300 hover:border-[#f2f1ed]/40 hover:text-[#f2f1ed]"
             >
-              {{ other.category }}
-              <ArrowUpRight class="size-3.5" aria-hidden="true" />
-            </NuxtLink>
+              <span class="group-hover:hidden">{{ other.category }}</span>
+              <span class="hidden group-hover:inline">Coming Soon</span>
+            </span>
           </div>
         </div>
       </section>

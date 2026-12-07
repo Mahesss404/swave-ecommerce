@@ -13,7 +13,7 @@ export const useHistoryAdmin = () => {
       try {
         const res = await $api.get("checkout", {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as CheckoutTableType[];

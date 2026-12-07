@@ -14,7 +14,7 @@ export const useUpdateStatusCheckout = (orderId: Ref<string>) => {
         const token = useCookie("token");
         const res = await $api.post(`checkout/${orderId.value}`, payload, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

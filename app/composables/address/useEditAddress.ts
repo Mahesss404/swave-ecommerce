@@ -14,7 +14,7 @@ export const useEditAddress = () => {
         const { id, ...data } = payload;
         const res = await $api.put(`/account/address/${id}`, data, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

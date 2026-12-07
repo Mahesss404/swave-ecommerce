@@ -13,7 +13,7 @@ export const useDeleteCart = () => {
         const token = useCookie("token");
         const res = await $api.delete(`/cart/${id}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data;

@@ -1,10 +1,10 @@
 import {
   CircleGauge,
-  Gem,
-  Leaf,
+  Cpu,
   Lightbulb,
   Mail,
   ShoppingBag,
+  Sparkles,
   Truck,
   User,
 } from "lucide-vue-next";
@@ -89,22 +89,22 @@ export const statusType = ["pending", "delivery", "cancel", "success"];
 
 export const ourValues = [
   {
-    icon: Gem,
-    title: "Exceptional Quality",
+    icon: Cpu,
+    title: "Thoughtful Engineering",
     description:
-      "We source only the finest materials and employ meticulous craftsmanship to ensure each piece exceeds expectations.",
-  },
-  {
-    icon: Leaf,
-    title: "Sustainability",
-    description:
-      "Our commitment to ethical sourcing and environmental responsibility shapes every aspect of our business.",
+      "We value technology that works with purpose. Every component, interaction, and detail should contribute to a meaningful experience.",
   },
   {
     icon: Lightbulb,
-    title: "Innovation",
+    title: "Creative Innovation",
     description:
-      "We continuously push boundaries, exploring new techniques and materials while honoring traditional craftsmanship.",
+      "We challenge conventional ideas by combining engineering and creativity to explore new ways of experiencing technology.",
+  },
+  {
+    icon: Sparkles,
+    title: "Personal Expression",
+    description:
+      "Technology doesn't have to feel ordinary. We create products that reflect individuality, character, and the joy of being different.",
   },
 ];
 

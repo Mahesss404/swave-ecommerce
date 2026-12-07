@@ -13,7 +13,7 @@ export const useDetailContact = (id: Ref<number>) => {
       try {
         const res = await $api.get(`/contact/${id.value}`, {
           headers: {
-            Authorization: `${token.value}`,
+            Authorization: `Bearer ${token.value}`,
           },
         });
         return res.data.data as CreateContactType;
